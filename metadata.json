@@ -1,0 +1,6 @@
+{
+  "name": "CloudForce CRM",
+  "description": "Interactive B2B Enterprise CRM modeled after Salesforce Sales Cloud Lightning Experience with lead conversion, opportunity kanban pipeline, activity logging, and live revenue analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
